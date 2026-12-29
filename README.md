@@ -85,6 +85,5 @@ A divisão do meu esforço acompanha três horizontes técnicos para evitar disp
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/italo-bruno-sec)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ib098)
 [![Email](https://img.shields.io/badge/Email-italo__bruno2021%40hotmail.com-0078D4?style=flat-square)](mailto:italo_bruno2021@hotmail.com)
